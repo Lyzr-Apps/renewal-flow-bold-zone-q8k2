@@ -1,0 +1,92 @@
+{
+  "agent_name": "Data Gathering Agent",
+  "agent_id": "69a54de6ae9567a35bcd6215",
+  "description": "Sends structured data request emails to clients via Gmail, ingests returned files (Excel, PDFs), normalizes and validates data completeness by coverage line, identifies gaps, auto-sends follow-up emails, pulls and organizes internal claims/loss history from uploaded files. Escalates immediately to broker with summary when data is incomplete or inconsistent.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "data_request_email": {
+      "subject": "string",
+      "body": "string",
+      "recipient": "string"
+    },
+    "completeness_score": "number",
+    "coverage_lines": [
+      {
+        "line_name": "string",
+        "status": "string",
+        "completeness_pct": "number",
+        "missing_items": [
+          "string"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "field": "string",
+        "description": "string",
+        "severity": "string",
+        "coverage_line": "string"
+      }
+    ],
+    "claims_history": [
+      {
+        "date": "string",
+        "type": "string",
+        "amount": "string",
+        "status": "string",
+        "description": "string"
+      }
+    ],
+    "follow_up_needed": "boolean",
+    "follow_up_email": {
+      "subject": "string",
+      "body": "string",
+      "recipient": "string"
+    },
+    "summary": "string"
+  },
+  "example_response": {
+    "data_request_email": {
+      "subject": "sample string",
+      "body": "sample string",
+      "recipient": "sample string"
+    },
+    "completeness_score": 0,
+    "coverage_lines": [
+      {
+        "line_name": "sample string",
+        "status": "sample string",
+        "completeness_pct": 0,
+        "missing_items": [
+          "sample string"
+        ]
+      }
+    ],
+    "data_gaps": [
+      {
+        "field": "sample string",
+        "description": "sample string",
+        "severity": "sample string",
+        "coverage_line": "sample string"
+      }
+    ],
+    "claims_history": [
+      {
+        "date": "sample string",
+        "type": "sample string",
+        "amount": "sample string",
+        "status": "sample string",
+        "description": "sample string"
+      }
+    ],
+    "follow_up_needed": false,
+    "follow_up_email": {
+      "subject": "sample string",
+      "body": "sample string",
+      "recipient": "sample string"
+    },
+    "summary": "sample string"
+  }
+}

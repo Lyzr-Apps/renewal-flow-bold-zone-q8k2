@@ -1,0 +1,96 @@
+{
+  "agent_name": "Strategy & Placement Agent",
+  "agent_id": "69a54de6cbef6f6e657b7e7b",
+  "description": "Recommends carriers to approach in priority order based on historical relationship strength, carrier appetite for client's industry/size/loss profile, competitive pricing signals, coverage breadth, commission structure, and underwriting turnaround. Suggests program structure optimizations and auto-generates carrier submission packages from ingested data.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "carrier_recommendations": [
+      {
+        "rank": "number",
+        "carrier_name": "string",
+        "overall_score": "number",
+        "relationship_score": "number",
+        "appetite_score": "number",
+        "pricing_score": "number",
+        "breadth_score": "number",
+        "commission_score": "number",
+        "speed_score": "number",
+        "rationale": "string",
+        "approach_notes": "string"
+      }
+    ],
+    "program_optimizations": [
+      {
+        "optimization": "string",
+        "benefit": "string",
+        "implementation": "string",
+        "risk": "string"
+      }
+    ],
+    "carriers_to_avoid": [
+      {
+        "carrier_name": "string",
+        "reason": "string"
+      }
+    ],
+    "submission_package": {
+      "executive_summary": "string",
+      "key_highlights": [
+        "string"
+      ],
+      "coverage_overview": "string"
+    },
+    "strategic_notes": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "carrier_recommendations": [
+      {
+        "rank": 0,
+        "carrier_name": "sample string",
+        "overall_score": 0,
+        "relationship_score": 0,
+        "appetite_score": 0,
+        "pricing_score": 0,
+        "breadth_score": 0,
+        "commission_score": 0,
+        "speed_score": 0,
+        "rationale": "sample string",
+        "approach_notes": "sample string"
+      }
+    ],
+    "program_optimizations": [
+      {
+        "optimization": "sample string",
+        "benefit": "sample string",
+        "implementation": "sample string",
+        "risk": "sample string"
+      }
+    ],
+    "carriers_to_avoid": [
+      {
+        "carrier_name": "sample string",
+        "reason": "sample string"
+      }
+    ],
+    "submission_package": {
+      "executive_summary": "sample string",
+      "key_highlights": [
+        "sample string"
+      ],
+      "coverage_overview": "sample string"
+    },
+    "strategic_notes": "sample string",
+    "summary": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

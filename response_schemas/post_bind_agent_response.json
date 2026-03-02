@@ -1,0 +1,136 @@
+{
+  "agent_name": "Post-Bind Agent",
+  "agent_id": "69a54de7825f3e4107229fe4",
+  "description": "Auto-generates binder documents, triggers certificate of insurance issuance, kicks off invoicing workflows, sends stakeholder notifications via Gmail, and creates a compliance archive package with full audit trail.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "binder_document": {
+      "policy_number": "string",
+      "effective_date": "string",
+      "expiry_date": "string",
+      "carrier": "string",
+      "premium": "string",
+      "coverage_summary": "string",
+      "key_terms": [
+        "string"
+      ]
+    },
+    "certificate_instructions": {
+      "certificate_holders": [
+        "string"
+      ],
+      "additional_insureds": [
+        "string"
+      ],
+      "special_requirements": [
+        "string"
+      ]
+    },
+    "invoicing": {
+      "total_premium": "string",
+      "payment_schedule": [
+        {
+          "due_date": "string",
+          "amount": "string",
+          "description": "string"
+        }
+      ],
+      "billing_contact": "string"
+    },
+    "notifications": [
+      {
+        "recipient": "string",
+        "type": "string",
+        "subject": "string",
+        "body": "string",
+        "sent_status": "string"
+      }
+    ],
+    "compliance_archive": {
+      "documents_captured": [
+        "string"
+      ],
+      "missing_documents": [
+        "string"
+      ],
+      "archive_status": "string"
+    },
+    "audit_trail_entry": {
+      "action": "string",
+      "timestamp": "string",
+      "performed_by": "string",
+      "details": "string"
+    },
+    "summary": "string"
+  },
+  "example_response": {
+    "binder_document": {
+      "policy_number": "sample string",
+      "effective_date": "sample string",
+      "expiry_date": "sample string",
+      "carrier": "sample string",
+      "premium": "sample string",
+      "coverage_summary": "sample string",
+      "key_terms": [
+        "sample string"
+      ]
+    },
+    "certificate_instructions": {
+      "certificate_holders": [
+        "sample string"
+      ],
+      "additional_insureds": [
+        "sample string"
+      ],
+      "special_requirements": [
+        "sample string"
+      ]
+    },
+    "invoicing": {
+      "total_premium": "sample string",
+      "payment_schedule": [
+        {
+          "due_date": "sample string",
+          "amount": "sample string",
+          "description": "sample string"
+        }
+      ],
+      "billing_contact": "sample string"
+    },
+    "notifications": [
+      {
+        "recipient": "sample string",
+        "type": "sample string",
+        "subject": "sample string",
+        "body": "sample string",
+        "sent_status": "sample string"
+      }
+    ],
+    "compliance_archive": {
+      "documents_captured": [
+        "sample string"
+      ],
+      "missing_documents": [
+        "sample string"
+      ],
+      "archive_status": "sample string"
+    },
+    "audit_trail_entry": {
+      "action": "sample string",
+      "timestamp": "sample string",
+      "performed_by": "sample string",
+      "details": "sample string"
+    },
+    "summary": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

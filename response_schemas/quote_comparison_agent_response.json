@@ -1,0 +1,112 @@
+{
+  "agent_name": "Quote Comparison Agent",
+  "agent_id": "69a54de734e68268d652ac3c",
+  "description": "Ingests carrier quotes as they arrive, builds structured comparison matrices across premium, coverage terms, deductibles, and exclusions. Generates a client recommendation presentation with clear rationale for the recommended option.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "quotes": [
+      {
+        "carrier_name": "string",
+        "premium": "string",
+        "deductible": "string",
+        "coverage_limit": "string",
+        "key_terms": [
+          "string"
+        ],
+        "exclusions": [
+          "string"
+        ],
+        "endorsements": [
+          "string"
+        ],
+        "total_cost_of_risk": "string",
+        "strengths": [
+          "string"
+        ],
+        "weaknesses": [
+          "string"
+        ]
+      }
+    ],
+    "recommended_option": {
+      "carrier_name": "string",
+      "rationale": "string",
+      "key_advantages": [
+        "string"
+      ]
+    },
+    "comparison_highlights": [
+      {
+        "factor": "string",
+        "best_option": "string",
+        "details": "string"
+      }
+    ],
+    "coverage_concerns": [
+      {
+        "carrier_name": "string",
+        "concern": "string",
+        "severity": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "quotes": [
+      {
+        "carrier_name": "sample string",
+        "premium": "sample string",
+        "deductible": "sample string",
+        "coverage_limit": "sample string",
+        "key_terms": [
+          "sample string"
+        ],
+        "exclusions": [
+          "sample string"
+        ],
+        "endorsements": [
+          "sample string"
+        ],
+        "total_cost_of_risk": "sample string",
+        "strengths": [
+          "sample string"
+        ],
+        "weaknesses": [
+          "sample string"
+        ]
+      }
+    ],
+    "recommended_option": {
+      "carrier_name": "sample string",
+      "rationale": "sample string",
+      "key_advantages": [
+        "sample string"
+      ]
+    },
+    "comparison_highlights": [
+      {
+        "factor": "sample string",
+        "best_option": "sample string",
+        "details": "sample string"
+      }
+    ],
+    "coverage_concerns": [
+      {
+        "carrier_name": "sample string",
+        "concern": "sample string",
+        "severity": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

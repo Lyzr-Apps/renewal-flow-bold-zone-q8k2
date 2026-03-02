@@ -1,0 +1,104 @@
+{
+  "agent_name": "Analysis Agent",
+  "agent_id": "69a54de6825f3e4107229fe2",
+  "description": "Performs year-over-year exposure change analysis on normalized client data, benchmarks against current market rate trends using web research, assesses how loss experience impacts expected carrier pricing, and generates a pricing outlook report with rate movement ranges and savings opportunities.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "exposure_analysis": [
+      {
+        "coverage_line": "string",
+        "prior_exposure": "string",
+        "current_exposure": "string",
+        "change_pct": "string",
+        "driver": "string"
+      }
+    ],
+    "market_benchmarks": [
+      {
+        "coverage_line": "string",
+        "market_trend": "string",
+        "rate_range_low": "string",
+        "rate_range_high": "string",
+        "market_context": "string"
+      }
+    ],
+    "loss_impact": {
+      "loss_ratio": "string",
+      "trend": "string",
+      "impact_assessment": "string",
+      "carrier_likely_response": "string"
+    },
+    "pricing_outlook": {
+      "best_case": "string",
+      "expected": "string",
+      "worst_case": "string",
+      "confidence_level": "string"
+    },
+    "savings_opportunities": [
+      {
+        "opportunity": "string",
+        "estimated_savings": "string",
+        "implementation": "string",
+        "risk_tradeoff": "string"
+      }
+    ],
+    "summary": "string",
+    "recommendations": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "exposure_analysis": [
+      {
+        "coverage_line": "sample string",
+        "prior_exposure": "sample string",
+        "current_exposure": "sample string",
+        "change_pct": "sample string",
+        "driver": "sample string"
+      }
+    ],
+    "market_benchmarks": [
+      {
+        "coverage_line": "sample string",
+        "market_trend": "sample string",
+        "rate_range_low": "sample string",
+        "rate_range_high": "sample string",
+        "market_context": "sample string"
+      }
+    ],
+    "loss_impact": {
+      "loss_ratio": "sample string",
+      "trend": "sample string",
+      "impact_assessment": "sample string",
+      "carrier_likely_response": "sample string"
+    },
+    "pricing_outlook": {
+      "best_case": "sample string",
+      "expected": "sample string",
+      "worst_case": "sample string",
+      "confidence_level": "sample string"
+    },
+    "savings_opportunities": [
+      {
+        "opportunity": "sample string",
+        "estimated_savings": "sample string",
+        "implementation": "sample string",
+        "risk_tradeoff": "sample string"
+      }
+    ],
+    "summary": "sample string",
+    "recommendations": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
